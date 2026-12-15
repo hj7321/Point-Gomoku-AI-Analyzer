@@ -2,7 +2,7 @@
 
 〈데블스 플랜: 데드 어게인〉 유배지 최종전으로 나온 게임인 **포인트 오목(Point Gomoku)** 규칙을 구현하고, 매 라운드마다 <b>오목 위협도 휴리스틱 + 몬테카를로 배팅 샘플링(Belief Sampling)</b>으로 **흑(BLACK) / 백(WHITE) 승률 변화**와 **Top 3 추천 선택·배팅 분배**를 실시간으로 분석하는 프로젝트입니다.
 
-🌐 **웹에서 바로 실행하기:** [https://hj7321.github.io/Point-Gomoku-AI-Analyzer/](https://www.google.com/search?q=https%3A%2F%2Fhj7321.github.io%2FPoint-Gomoku-AI-Analyzer%2F)
+🌐 **웹에서 바로 실행하기:** [https://hj7321.github.io/Point-Gomoku-AI-Analyzer/](https://hj7321.github.io/Point-Gomoku-AI-Analyzer/)
 
 ## 주요 기능
 
