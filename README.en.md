@@ -1,8 +1,17 @@
 # Point Gomoku AI Win-Rate Analyzer
 
-An implementation of **Point Gomoku (포인트 오목)**—featured as the final Exile Match in *The Devil's Plan: Dead Again*—that analyzes **BLACK / WHITE win-rate shifts** and **Top 3 recommended selections and bid distributions** every round in real time using a **Gomoku threat heuristic + Monte Carlo bid sampling (Belief Sampling)**.
+<img src="assets/full-screenshot.png" alt="Full screenshot of Point Gomoku AI Win-Rate Analyzer" width="750" />
+
+An implementation of **Point Gomoku (포인트 오목)**—featured as the final Exile Match in _The Devil's Plan: Dead Again_—that analyzes **BLACK / WHITE win-rate shifts** and **Top 3 recommended selections and bid distributions** every round in real time using a **Gomoku threat heuristic + Monte Carlo bid sampling (Belief Sampling)**.
 
 🌐 **Play Live on the Web:** [https://hj7321.github.io/Point-Gomoku-AI-Analyzer/](https://hj7321.github.io/Point-Gomoku-AI-Analyzer/)
+
+## Table of Contents
+
+- [Key Features](#Key-Features)
+- [How the Monte Carlo Bid Sampling AI Works](#How-the-Monte-Carlo-Bid-Sampling-AI-Works)
+- [Project Structure](#Project-Structure)
+- [How to Run](#How-to-Run)
 
 ## Key Features
 

@@ -1,8 +1,17 @@
 # Point Gomoku (포인트 오목) AI Win-Rate Analyzer
 
+<img src="assets/full-screenshot.png" alt="포인트 오목 AI 승률 분석기 전체 화면" width="750" />
+
 〈데블스 플랜: 데드 어게인〉 유배지 최종전으로 나온 게임인 **포인트 오목(Point Gomoku)** 규칙을 구현하고, 매 라운드마다 <b>오목 위협도 휴리스틱 + 몬테카를로 배팅 샘플링(Belief Sampling)</b>으로 **흑(BLACK) / 백(WHITE) 승률 변화**와 **Top 3 추천 선택·배팅 분배**를 실시간으로 분석하는 프로젝트입니다.
 
 🌐 **웹에서 바로 실행하기:** [https://hj7321.github.io/Point-Gomoku-AI-Analyzer/](https://hj7321.github.io/Point-Gomoku-AI-Analyzer/)
+
+## 목차
+
+- [주요 기능](#주요-기능)
+- [몬테카를로 배팅 샘플링 AI 동작 원리 및 프로그램 적용 방식](#몬테카를로-배팅-샘플링-AI-동작-원리-및-프로그램-적용-방식)
+- [폴더 구조](#폴더-구조)
+- [실행 방법](#실행-방법)
 
 ## 주요 기능
 
